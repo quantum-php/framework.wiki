@@ -9,11 +9,15 @@ In order to setup The Quantum framework on your server, make sure it meets to th
 ### Installation
 The following few commands will install The Quantum framework and its dependencies on your machine
 
-> git clone https://github.com/softberg/quantum-framework-php.git myproject
+```bash
+git clone https://github.com/softberg/quantum-framework-php.git myproject
 
 cd myproject
 
 composer require quantum/framework
 
 cd public
+
+php -S localhost:8080
+```
 
